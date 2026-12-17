@@ -1,0 +1,4 @@
+name: ShopBot
+version: 1.0
+main: com.shopbot.ShopBotPlugin
+api-version: '1.21'
